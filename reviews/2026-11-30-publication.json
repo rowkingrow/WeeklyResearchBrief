@@ -1,0 +1,89 @@
+{
+  "issue": "2026-11-30",
+  "status": "published_and_fixed_commit_readback_verified",
+  "repository": "rowkingrow/WeeklyResearchBrief",
+  "branch": "main",
+  "content_commit": "9b6b278446d7e40c760d5ae648d7df0fc0a61390",
+  "content_parent_commit": "82701f1a4ebb88249ec2b0b716148bc26f0ad718",
+  "researchmap_readonly_commit": "0fb6e08296c1d062e43bfe70eb402ca2827bef39",
+  "content_readback_completed_at": "2026-11-30T08:13:52+08:00",
+  "publication_method": {
+    "force": false,
+    "expected_sha_used": true,
+    "head_rechecked": true
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "utf8_bytes": 6989,
+      "content_equal": true,
+      "expected_git_blob_sha": "9fb78fe02a1963afb5b3d9cde97aa9da4ff2d603",
+      "remote_git_blob_sha": "9fb78fe02a1963afb5b3d9cde97aa9da4ff2d603",
+      "blob_equal": true
+    },
+    {
+      "path": "index/papers.json",
+      "utf8_bytes": 261909,
+      "content_equal": true,
+      "expected_git_blob_sha": "c4990718621f0972a6ac10cd9b7745c53f57a7fd",
+      "remote_git_blob_sha": "c4990718621f0972a6ac10cd9b7745c53f57a7fd",
+      "blob_equal": true
+    },
+    {
+      "path": "briefs/2026/2026-11-30.md",
+      "utf8_bytes": 15775,
+      "content_equal": true,
+      "expected_git_blob_sha": "382583c6a1610cd7db1e656680f0fec476584971",
+      "remote_git_blob_sha": "382583c6a1610cd7db1e656680f0fec476584971",
+      "blob_equal": true
+    },
+    {
+      "path": "briefs/2026/2026-11-30.papers.json",
+      "utf8_bytes": 20824,
+      "content_equal": true,
+      "expected_git_blob_sha": "5bcf0166d9af48c1f5362dded918d86d4225e4b0",
+      "remote_git_blob_sha": "5bcf0166d9af48c1f5362dded918d86d4225e4b0",
+      "blob_equal": true
+    },
+    {
+      "path": "reviews/2026-11-30-checks.md",
+      "utf8_bytes": 3148,
+      "content_equal": true,
+      "expected_git_blob_sha": "7b5bddc00673fccad988558e6fe57d3d2336274b",
+      "remote_git_blob_sha": "7b5bddc00673fccad988558e6fe57d3d2336274b",
+      "blob_equal": true
+    }
+  ],
+  "index": {
+    "before": 62,
+    "after": 68,
+    "original_objects_unchanged": true,
+    "new": 1,
+    "catchup": 2,
+    "backfill": 2,
+    "resource_update": 1
+  },
+  "checks": {
+    "reading": "01 full_html_sections; 02 full_pdf_pages_checked (all 24 pages text; page 17 visual); 03/H1/H2 abstract_only; V1 abstract_only plus full data card",
+    "arithmetic": "02 Table 7 cost reductions independently recomputed: 3.2127%, 12.8024%, 21.2618%",
+    "byte_verification": "Five UTF-8 remote contents equal prepared strings; five remote Git blob IDs equal locally computed expected IDs",
+    "visual": "02 PDF page 17 Table 8/Figure 5 checked; other pages not visually checked",
+    "scientific_code_obtained": 0,
+    "scientific_code_run": 0
+  },
+  "permissions": {
+    "researchmap_writes": 0,
+    "google_drive_writes": 0,
+    "new_branches": 0,
+    "new_pull_requests": 0,
+    "automation_changes": 0
+  },
+  "remaining_source_limits": [
+    "7 citation anchors unresolved; partial source 503 responses",
+    "37 author names unresolved; partial Crossref 429 responses",
+    "本期未检索中文数据库",
+    "Two additional leads have unresolved first-online/content evidence and are not counted as confirmed findings",
+    "H1 first-online date, H2 full-text access, 03 complete-paper availability and several data/code license conditions remain unknown",
+    "V1 first-online date unknown; proceedings issue and arXiv version dates recorded separately"
+  ]
+}
