@@ -1,0 +1,501 @@
+{
+  "schema_version": "2026-11-11",
+  "issue": "2026-11-30",
+  "cutoff": "2026-11-30T08:00:00+08:00",
+  "new_window_start": "2026-11-23T08:00:00+08:00",
+  "catchup_window_start": "2026-10-26T08:00:00+08:00",
+  "actual_start": "2026-11-30T08:03:51+08:00",
+  "lanes_run": [
+    {
+      "lane": "citation",
+      "executed": true,
+      "status": "partial",
+      "source": "OpenAlex DOI锚点→施引作品",
+      "checked": 91,
+      "queried": 84,
+      "records": 61,
+      "retained": 1,
+      "note": "7锚点未成功解析，部分请求503；69灾害核心锚点与22个其他核心轮换锚点。"
+    },
+    {
+      "lane": "venue",
+      "executed": true,
+      "status": "completed_with_source_limits",
+      "source": "Crossref＋OpenAlex逐刊扫描",
+      "checked": 11,
+      "records": 2361,
+      "retained": 1,
+      "note": "11刊均获OpenAlex结果；Crossref部分429，两个来源可能重复。日期再以出版者核对。"
+    },
+    {
+      "lane": "team",
+      "executed": true,
+      "status": "partial",
+      "source": "库内DOI作者记录及OpenAlex作者作品",
+      "checked": 38,
+      "author_identities": 116,
+      "records": 62,
+      "retained": 0,
+      "note": "153姓名中37未解析；已核查30位团队主联系人身份。索引归并可有噪声，未按同名直接采用。"
+    },
+    {
+      "lane": "preprint",
+      "executed": true,
+      "status": "completed_web_search",
+      "source": "arXiv、SSRN、EarthArXiv/ESS Open Archive公开检索",
+      "retained": 0,
+      "resource_updates": 1,
+      "note": "arXiv新上传一条为已有会议版公开版本，列资源栏；其他检索未形成合格新候选。"
+    },
+    {
+      "lane": "keyword",
+      "executed": true,
+      "status": "completed_web_search",
+      "source": "搜索引擎、出版社、Sciforum、作者机构",
+      "retained": 1,
+      "resource_updates": 1,
+      "note": "weather/typhoon/forecast与vessel/routing/fuel/port组合，并按题名DOI回查；查到的页面抓取日期不作为发表日。"
+    },
+    {
+      "lane": "chinese",
+      "executed": true,
+      "status": "partial",
+      "source": "中国航海官网及中文检索",
+      "retained": 0,
+      "note": "本期未检索中文数据库。公开期刊命中旧文献；未核实窗口内可纳入的新研究。"
+    }
+  ],
+  "backfill_topic": "Q03",
+  "backfill_search": {
+    "anchors": [
+      "P0014",
+      "P0050",
+      "P0075"
+    ],
+    "parents": 118,
+    "forward": 27,
+    "errors": [],
+    "keywords": [
+      "maritime traffic complexity near miss",
+      "multi-ship encounter network"
+    ]
+  },
+  "feedback": {
+    "total": {
+      "P": 3,
+      "R": 0,
+      "S": 0,
+      "T": 0,
+      "pending": 17
+    },
+    "by_issue": {
+      "2026-11-02": {
+        "P": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 4
+      },
+      "2026-11-09": {
+        "P": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 4
+      },
+      "2026-11-16": {
+        "P": 3,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 6
+      },
+      "2026-11-23": {
+        "P": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 3
+      }
+    },
+    "by_lane": {
+      "unrecorded": {
+        "P": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 8
+      },
+      "team": {
+        "P": 1,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 2
+      },
+      "venue": {
+        "P": 2,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 3
+      },
+      "keyword": {
+        "P": 1,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 5
+      },
+      "citation": {
+        "P": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 4
+      }
+    }
+  },
+  "counts": {
+    "new": 1,
+    "catchup": 2,
+    "backfill": 2,
+    "resource_updates": 1,
+    "focus": 1
+  },
+  "dedup": {
+    "researchmap_records": 291,
+    "weekly_existing_records": 62,
+    "unique_metadata_screened": 1894,
+    "matches": {
+      "P": 5,
+      "R": 0,
+      "S": 0,
+      "T": 0,
+      "weekly": 3
+    },
+    "new_entries": 6
+  },
+  "snapshots": {
+    "weekly": "82701f1a4ebb88249ec2b0b716148bc26f0ad718",
+    "researchmap": "0fb6e08296c1d062e43bfe70eb402ca2827bef39"
+  },
+  "papers": [
+    {
+      "code_obtained": false,
+      "code_run": false,
+      "correction_status": "截至本轮所读来源未见独立勘误；非穷尽核验",
+      "first_reported_issue": "2026-11-30",
+      "last_reported_issue": "2026-11-30",
+      "id": "W20261130-01",
+      "number": "01",
+      "title": "Machine Learning-Based Ship Fuel Consumption Prediction: A Validation Framework Linking Information Availability, Loss Alignment and Out-of-Time Evaluation",
+      "title_zh": "燃耗预测的信息时钟与跨时间验证",
+      "authors": [
+        "Zhenqing Su",
+        "Yijing Wei"
+      ],
+      "journal": "Journal of Marine Science and Engineering",
+      "citation_detail": "14(23),2262 (2026)",
+      "doi": "10.3390/jmse14232262",
+      "first_online_date": "2026-11-27",
+      "date_evidence": "出版社首发日期",
+      "window": "new",
+      "lane": [
+        "venue"
+      ],
+      "branches": [
+        "Q04"
+      ],
+      "framework_cell": "无特定驱动：常态活动测量或方法开发 × 能耗与排放",
+      "nearest_prior_work": [
+        "P0001",
+        "P0164"
+      ],
+      "one_line": "三艘渔船一个月传感器记录及两艘姊妹船多年日志显示，同期燃耗重建与提前预测的表现差别显著。",
+      "comparison": "相对P0001的环境排放估计及P0164的航次仿真验证，增量在于联合检查输入可得时点、损失函数、滚动验证和跨船迁移。",
+      "sample": "按时间切分、逐日滚动起点、split-conformal区间与跨船测试；比较持续值、树模型及速度关系。",
+      "findings": "作者报告部分轴系输入使同期误差下降超过90%；10—120分钟提前预测中，使用当前窗口信息的平方损失树模型在两船上MAE均高于持续值基线。",
+      "boundary": "样本船少；测量链冗余不证明轴功率一定由转速扭矩计算。燃料单位与仪器校准亦有限制。尚不能外推气旋事件或实际节油效益。",
+      "input_data": "船载传感器及航次日志；作者声明可向通讯作者申请，许可和获得条件需单独确认。",
+      "output_data": "预测误差、覆盖率和迁移结果在正文表格；机器可读结果未取得。",
+      "code_status": "所读页面未发现代码入口；许可待确认。",
+      "reading_scope": "full_html_sections",
+      "read_sections": [
+        "摘要",
+        "Limitations",
+        "Data Availability",
+        "Appendix A"
+      ],
+      "source": "https://www.mdpi.com/2077-1312/14/23/2262",
+      "fulltext_url": "https://www.mdpi.com/2077-1312/14/23/2262/pdf",
+      "access": "开放HTML/PDF；CC BY出版社文章许可，数据单独申请",
+      "article_type": "journal_article"
+    },
+    {
+      "code_obtained": false,
+      "code_run": false,
+      "correction_status": "截至本轮所读来源未见独立勘误；非穷尽核验",
+      "first_reported_issue": "2026-11-30",
+      "last_reported_issue": "2026-11-30",
+      "id": "W20261130-02",
+      "number": "02",
+      "title": "A Simulation Optimization Framework for Dynamic Vessel Diversion Under Port Closure Disruptions",
+      "title_zh": "封港后的动态改港与拥堵转移",
+      "authors": [
+        "Yeon Ho Cha",
+        "Yunjee Kim",
+        "Minsu Woo",
+        "Jeongeum Kim",
+        "Sewoong Oh",
+        "Sung Won Cho"
+      ],
+      "journal": "Mathematics",
+      "citation_detail": "14(22),4229 (2026)",
+      "doi": "10.3390/math14224229",
+      "first_online_date": "2026-11-17",
+      "date_evidence": "出版社页面及版本记录2026-11-17 14:23 CET",
+      "window": "catchup",
+      "lane": [
+        "citation"
+      ],
+      "branches": [
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q05"
+      ],
+      "framework_cell": "其他自然灾害 × 空间与网络；其他自然灾害 × 时间与运营",
+      "nearest_prior_work": [
+        "P0045",
+        "P0050"
+      ],
+      "one_line": "釜山—光阳离散事件模拟中，96小时关闭下的改港方案降低总物流成本3.21%—21.26%，同时增加替代港原有船舶等待。",
+      "comparison": "P0045提供流量容量与联运恢复，P0050观察台风下网络调整；本文加入到船时的队长阈值、概率改港与在途容量预留。直接先例包括Martagan等预定船舶分流模拟（文献14）。",
+      "sample": "2024 PORT-MIS全集装箱船；8种关闭时长12—96小时、211方案、300选择重复及300独立评价重复。釜山34泊位、光阳8泊位、接收容量13。服务时间剔除停港不足300分钟和IQR上限外值，再乘0.70近似泊位占用。",
+      "findings": "96小时情景低/中/高货物时间价值对应3.21/12.80/21.26%成本降幅，主港最大队长下降18.47—30.31%；替代港原有船舶总等待从0.83增加到452.18—1058.73船小时。",
+      "boundary": "替代港假设不受灾；集中决策和协商条件强。缺少实测等待或泊位利用率外部验证，收益对0.70服务时间换算敏感。",
+      "input_data": "PORT-MIS https://new.portmis.go.kr/；数据提供方条款限制，处理数据向通讯作者申请；本轮未取得。",
+      "output_data": "成本、队列和策略表格可读；加工数据与仿真代码未取得。",
+      "code_status": "未核实公开代码库与代码许可；未运行科学模型。",
+      "reading_scope": "full_pdf_pages_checked",
+      "read_sections": [
+        "全文文本",
+        "公式9—13",
+        "表7—8",
+        "数据声明"
+      ],
+      "pages_checked": [
+        17
+      ],
+      "source": "https://www.mdpi.com/2227-7390/14/22/4229",
+      "fulltext_url": "https://www.mdpi.com/2227-7390/14/22/4229/pdf",
+      "access": "已取得24页PDF、读文本及第17页表8和图5；CC BY 4.0",
+      "article_type": "journal_article"
+    },
+    {
+      "code_obtained": false,
+      "code_run": false,
+      "correction_status": "截至本轮所读来源未见独立勘误；非穷尽核验",
+      "first_reported_issue": "2026-11-30",
+      "last_reported_issue": "2026-11-30",
+      "id": "W20261130-03",
+      "number": "03",
+      "title": "An Enhanced Physics-Guided Machine Learning Model for Estimating Ship Fuel Consumption from AIS Data",
+      "title_zh": "用波浪附加阻力增强AIS燃耗估计",
+      "authors": [
+        "Hamed Majidiyan",
+        "Gholam Reza Emad",
+        "T M Rabiul Islam",
+        "James Curr"
+      ],
+      "journal": "The 2nd International Online Conference on Marine Science and Engineering, MDPI",
+      "citation_detail": "会议摘要；会议2026-11-23—25",
+      "doi": null,
+      "first_online_date": "2026-11-18",
+      "date_evidence": "Sciforum Published date；会议时间单独记录",
+      "window": "catchup",
+      "lane": [
+        "keyword"
+      ],
+      "branches": [
+        "Q04"
+      ],
+      "framework_cell": "气候与环境变化 × 能耗与排放",
+      "nearest_prior_work": [
+        "P0001",
+        "P0152"
+      ],
+      "one_line": "作者以Supramax散货船的大西洋代表海况建立Maxsurf水动力响应矩阵，并训练结合AIS运行变量的神经网络。",
+      "comparison": "与P0001环境修正、P0152风载荷燃耗最接近，增加船型、吃水、波高周期和相对方向的模拟特征；独立增量受摘要细节限制。",
+      "sample": "参数化Supramax数据及真实航次评价；样本量、船舶独立性、时间划分、具体基线与误差值未公布于所读摘要。",
+      "findings": "作者声称估计改善；暂无可核查的效应数值。",
+      "boundary": "会议摘要证据；未确认完整论文和评审范围。仿真物理约束的加入本身不证明跨船泛化。",
+      "input_data": "AIS、船型与Maxsurf仿真矩阵；原始数据入口和Maxsurf使用许可待确认。",
+      "output_data": "水动力响应矩阵和训练模型未找到公开下载。",
+      "code_status": "未找到公开代码入口，许可未知。",
+      "reading_scope": "abstract_only",
+      "source": "https://sciforum.net/paper/37925",
+      "fulltext_url": null,
+      "access": "摘要可读；完整稿件下载入口未核实",
+      "article_type": "conference_abstract"
+    },
+    {
+      "code_obtained": false,
+      "code_run": false,
+      "correction_status": "截至本轮所读来源未见独立勘误；非穷尽核验",
+      "first_reported_issue": "2026-11-30",
+      "last_reported_issue": "2026-11-30",
+      "id": "W20261130-H1",
+      "number": "H1",
+      "title": "The Effect of Traffic Complexity on the Development of Near Misses on the North Sea",
+      "title_zh": "北海复杂会遇与近失事件",
+      "authors": [
+        "Fulko van Westrenen",
+        "Joost Ellerbroek"
+      ],
+      "journal": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+      "citation_detail": "47(3),432–440 (2017)",
+      "doi": "10.1109/TSMC.2015.2503605",
+      "first_online_date": null,
+      "issue_date": "2017-03",
+      "date_evidence": "机构题录确认卷期2017；精确首次在线日待核，DOI中的2015不作为日期",
+      "window": "backfill",
+      "lane": [
+        "keyword"
+      ],
+      "branches": [
+        "Q03"
+      ],
+      "framework_cell": "无特定驱动：常态活动测量或方法开发 × 航行安全与碰撞风险",
+      "nearest_prior_work": [
+        "P0014",
+        "P0075"
+      ],
+      "one_line": "北海AIS研究发现复杂冲突对应更多近失事件，且近失事件在若干地点集中。",
+      "comparison": "为P0014动态会遇分类、P0075交通复杂度提供以近失结果对照几何复杂度的直接先例。",
+      "sample": "北海AIS筛选需操纵避碰的冲突并计算近失；本轮摘要未核对样本时长和船数。",
+      "findings": "空间聚集与复杂冲突关联；作者机构摘要支持，未做数值复算。",
+      "boundary": "计算近失的阈值依赖及共用AIS特征可能影响关联；未证明事故因果效应或气旋特有效应。",
+      "input_data": "AIS；原始数据获取及许可未核实。",
+      "output_data": "冲突/近失识别结果未核实开放下载。",
+      "code_status": "未确认公开代码，未取得、未运行。",
+      "reading_scope": "abstract_only",
+      "source": "https://repository.tudelft.nl/record/uuid%3A36095af1-e224-4d6d-b930-111a5296e689",
+      "fulltext_url": "https://research.tudelft.nl/files/11955559/van_Westrenen_Ellerbroek_2017_The_Effect_of_Traffic_Complexity_on_the_Development_of_Near_Misses_on_the_North_Sea.pdf",
+      "access": "机构接受稿可获取；个人研究用途，进一步再分发许可未确认",
+      "article_type": "journal_article"
+    },
+    {
+      "code_obtained": false,
+      "code_run": false,
+      "correction_status": "截至本轮所读来源未见独立勘误；非穷尽核验",
+      "first_reported_issue": "2026-11-30",
+      "last_reported_issue": "2026-11-30",
+      "id": "W20261130-H2",
+      "number": "H2",
+      "title": "Improving conflicts detection in maritime traffic: Case studies on the effect of traffic complexity on ship collisions",
+      "title_zh": "从近失关联走向三起真实碰撞案例",
+      "authors": [
+        "Fulko van Westrenen",
+        "Michael Baldauf"
+      ],
+      "journal": "Proceedings of the Institution of Mechanical Engineers, Part M: Journal of Engineering for the Maritime Environment",
+      "citation_detail": "234(1),209–222 (2020)",
+      "doi": "10.1177/1475090219845975",
+      "first_online_date": "2019-05-19",
+      "issue_date": "2020-02",
+      "date_evidence": "Sage电子发表与卷期字段",
+      "window": "backfill",
+      "lane": [
+        "keyword"
+      ],
+      "branches": [
+        "Q03"
+      ],
+      "framework_cell": "无特定驱动：常态活动测量或方法开发 × 航行安全与碰撞风险",
+      "nearest_prior_work": [
+        "P0014",
+        "P0075"
+      ],
+      "one_line": "研究复盘三起公海碰撞，探讨复杂几何会遇能否提前显示冲突解决困难。",
+      "comparison": "延续H1的近失复杂度方法，转向真实事故案例；可与P0014/P0075比较指标解释、预警时钟和结果验证。",
+      "sample": "三起真实公海碰撞；摘要未给对照样本、预警提前量与误报率。",
+      "findings": "作者认为高复杂情形能够提前识别；案例级结论尚需独立样本验证。",
+      "boundary": "事故案例选择不能估计总体碰撞概率；认知可靠性机制需要额外观测。",
+      "input_data": "事故与轨迹材料；原始下载和许可待确认。",
+      "output_data": "案例分析结果；可下载数据未核实。",
+      "code_status": "未找到已核实代码入口。",
+      "reading_scope": "abstract_only",
+      "source": "https://journals.sagepub.com/doi/10.1177/1475090219845975",
+      "fulltext_url": "https://journals.sagepub.com/doi/pdf/10.1177/1475090219845975",
+      "access": "摘要可读；出版社全文需访问权限，未确认开放稿",
+      "article_type": "journal_article"
+    },
+    {
+      "code_obtained": false,
+      "code_run": false,
+      "correction_status": "截至本轮所读来源未见独立勘误；非穷尽核验",
+      "first_reported_issue": "2026-11-30",
+      "last_reported_issue": "2026-11-30",
+      "id": "W20261130-V1",
+      "number": "V1",
+      "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+      "title_zh": "SAR–AIS表征数据与开放版本",
+      "authors": [
+        "Rikard Vinge",
+        "Miguel A. Belenguer-Plomer",
+        "Isabelle Wittmann",
+        "Octavian Dumitru",
+        "Michele Lazzarini",
+        "Sergio Albani",
+        "Conrad M Albrecht"
+      ],
+      "journal": "Proceedings of SPIE",
+      "citation_detail": "14290,1429003 (2026); arXiv:2611.34899v1",
+      "doi": "10.1117/12.3116838",
+      "related_dois": [
+        "10.48550/arXiv.2611.34899"
+      ],
+      "first_online_date": null,
+      "issue_date": "2026-11-12",
+      "version_date": "2026-11-25T18:51:36Z",
+      "date_evidence": "Crossref会议版published-print为11月12日；arXiv版本时刻已核实；精确首次在线日待核",
+      "window": "resource_update",
+      "lane": [
+        "preprint",
+        "keyword"
+      ],
+      "branches": [
+        "Q03"
+      ],
+      "framework_cell": "无特定驱动：常态活动测量或方法开发 × 空间与网络",
+      "nearest_prior_work": [
+        "P0200"
+      ],
+      "one_line": "论文用TerraMind压缩表征进行船舶检测与定位，公开关联约2,000幅SAR影像的AIS标注资源。",
+      "comparison": "相对P0200多模态港口扰动分析，本资源提供传感器级船位核查样本，属于间接测量支持。",
+      "sample": "数据卡列2010个单船S1数据立方体、美国13港周边AIS；S1约2.3GB，全包约14GB。",
+      "findings": "摘要报告检测ROC-AUC0.95，船长大于100米样本定位中位误差约300米。",
+      "boundary": "单船样本及船长选择限制对拥挤多船、恶劣天气场景的外推；类型识别与船长相关。",
+      "input_data": "MarineCadastre AIS和Sentinel-1；来源、时钟和许可说明见公开数据卡。",
+      "output_data": "GeoTIFF、CSV位置边界框与船型标签；https://huggingface.co/datasets/embed2scale/S1-single-ship-downstream，CC BY 4.0覆盖作者贡献，底层NOAA资料另依原条件。",
+      "code_status": "数据卡链接NeuCo-Bench兼容工具；本轮未取得代码、未核实代码许可或运行。",
+      "reading_scope": "abstract_only",
+      "additional_reading": "已读完整数据卡；论文全文未读",
+      "source": "https://arxiv.org/abs/2611.34899",
+      "fulltext_url": "https://arxiv.org/pdf/2611.34899",
+      "access": "arXiv开放全文入口、数据卡已核实；未下载数据；论文再分发许可待核",
+      "article_type": "conference_paper_with_arxiv_version"
+    }
+  ],
+  "privacy_note": "公开内容省略逐篇suggested_tier、个人阅读状态和私有想法。",
+  "remaining": [
+    "7个引文锚点未解析",
+    "37个团队姓名未成功绑定DOI作者身份",
+    "中文数据库未检索",
+    "2条高度相关的新上线线索的出版社正文受阻、首次在线日期未闭合，未计入推荐",
+    "H1精确电子发表日、V1会议版首次在线日待核",
+    "科学代码取得和运行均为0"
+  ]
+}
