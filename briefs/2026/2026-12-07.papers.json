@@ -1,0 +1,421 @@
+{
+  "issue": "2026-12-07",
+  "status": "published_with_search_coverage_limits",
+  "window": {
+    "start": "2026-11-30T08:00:00+08:00",
+    "cutoff": "2026-12-07T08:00:00+08:00",
+    "catchup_start": "2026-11-02T08:00:00+08:00"
+  },
+  "researchmap_readonly_sha": "1f5025ffbe0d5366e61a6520c1be0a50278f5d09",
+  "lanes_run": {
+    "citation": {
+      "status": "partial",
+      "attempted": 110,
+      "resolved": 96,
+      "records": 126,
+      "source": "OpenAlex DOI→cites",
+      "retained": 2,
+      "note": "14锚点未解析；每锚点最多100条，非穷尽"
+    },
+    "venue": {
+      "status": "partial",
+      "attempted": 12,
+      "resolved": 8,
+      "records": 921,
+      "source": "OpenAlex sources→works；4未解析期刊补网页关键词检索",
+      "retained": 0,
+      "note": "JMSE、RESS、Ocean Engineering每刊200条上限，未分页；12刊中8刊成功精确匹配，4刊未解析"
+    },
+    "team": {
+      "status": "partial",
+      "attempted": 44,
+      "resolved": 37,
+      "records": 65,
+      "source": "库内DOI署名身份→OpenAlex作者作品；出版社核查",
+      "retained": 1,
+      "version_updates": 1,
+      "note": "每组首篇DOI核对主联系人；7人未精确解析，核心成员未逐人穷尽"
+    },
+    "preprint": {
+      "status": "web_search_completed",
+      "source": "arXiv、SSRN、EarthArXiv、ESS Open Archive",
+      "retained": 0,
+      "note": "公开关键词检索未产生通过核验的新候选"
+    },
+    "keyword": {
+      "status": "web_search_completed",
+      "source": "出版社、机构站；weather/typhoon/forecast×vessel/fuel/port",
+      "retained": 2,
+      "note": "含02与引文通道重复的01"
+    },
+    "chinese": {
+      "status": "partial",
+      "source": "中国航海、交通科学与工程、水运工程及中文网页检索",
+      "retained": 0,
+      "note": "本期未检索中文数据库；官网命中旧卷期与日期待核线索"
+    }
+  },
+  "backfill_topic": "Q04",
+  "backfill_scope": "P0001、P0048元数据参考文献共88条及不限年关键词；无日期限制的完整施引检索未完成",
+  "feedback": {
+    "by_issue": {
+      "2026-11-09": {
+        "P": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 4
+      },
+      "2026-11-16": {
+        "P": 3,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 6
+      },
+      "2026-11-23": {
+        "P": 1,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 2
+      },
+      "2026-11-30": {
+        "P": 1,
+        "R": 1,
+        "S": 0,
+        "T": 0,
+        "pending": 1
+      }
+    },
+    "by_lane": {
+      "unrecorded": {
+        "P": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 4
+      },
+      "team": {
+        "P": 1,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 2
+      },
+      "venue": {
+        "P": 2,
+        "R": 1,
+        "S": 0,
+        "T": 0,
+        "pending": 3
+      },
+      "keyword": {
+        "P": 2,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 5
+      },
+      "citation": {
+        "P": 1,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "pending": 4
+      }
+    }
+  },
+  "papers": [
+    {
+      "number": "01",
+      "title": "National Paperless Trade and Port Call Resilience: Evidence from COVID-19 Containment and Tropical Cyclones",
+      "title_zh": "无纸化贸易与气旋后挂靠恢复",
+      "authors": [
+        "Abdelhafid Khazzar",
+        "Moncif Khazzar",
+        "Mohamed Laamimach",
+        "Ouail El Imrani",
+        "Marwane Benhadou",
+        "Aziz Mabrouk"
+      ],
+      "journal": "Logistics",
+      "citation_detail": "10(12),291",
+      "doi": "10.3390/logistics10120291",
+      "first_online_date": "2026-12-03",
+      "window": "new",
+      "lane": [
+        "citation",
+        "keyword"
+      ],
+      "branches": [
+        "Q04",
+        "Q05"
+      ],
+      "framework_cell": "台风／飓风／热带气旋 × 时间与运营",
+      "nearest_prior_work": [
+        "P0048",
+        "P0004"
+      ],
+      "one_line": "1222次港口暴露的反事实分析估计，气旋造成约1.6个正常活动日的挂靠缺口，四周补偿比例不确定。",
+      "comparison": "相对Verschuur等P0048的灾害恢复测量及Kuai等P0004的多气旋韧性模型，增量是同期无风暴伪事件校正预测漂移，并检验国家无纸化贸易指标。",
+      "sample": "气旋样本284港、181风暴，2020—2026；回归1123对；另含489港、81国疫情比较。",
+      "findings": "作者未检出国家无纸化贸易分数的韧性收益；分数集中、层级错配限制解释。",
+      "boundary": "挂靠量不能直接代表货运量；恢复为反事实模型估计。",
+      "input_data": "PortWatch https://portwatch.imf.org；IBTrACS doi:10.25921/82ty-9e16；UN https://untfsurvey.org；原文声明公开，本轮未下载，逐源再利用许可待核。",
+      "output_data": "衍生数据与分析计划需向通讯作者合理申请。",
+      "code_status": "合理申请获取；未取得，许可待确认。",
+      "reading_scope": "full_html_sections",
+      "additional_reading": "已读摘要、3.2—3.5、4.2、数据声明和附录A部分；未逐页检查PDF及补充材料。",
+      "source": "https://www.mdpi.com/2305-6290/10/12/291",
+      "fulltext_url": "https://www.mdpi.com/2305-6290/10/12/291/pdf",
+      "access": "开放全文",
+      "id": "W20261207-01",
+      "article_type": "journal_article",
+      "code_obtained": false,
+      "code_run": false,
+      "first_reported_issue": "2026-12-07",
+      "last_reported_issue": "2026-12-07",
+      "correction_status": "所读范围未见勘误；未穷尽核验"
+    },
+    {
+      "number": "02",
+      "title": "Addressing systematic underestimation in a global ship emission inventory through improved fleet representation and fuel compliance characterization",
+      "title_zh": "船队更新与燃油合规路径造成的清单偏差",
+      "authors": [
+        "Weiwei Zhang",
+        "Zhaofeng Lv",
+        "Wen Yi",
+        "Tingkun He",
+        "Bensheng Xiao",
+        "Feng Sun",
+        "Qiang Zhang",
+        "Huan Liu"
+      ],
+      "journal": "Atmospheric Chemistry and Physics",
+      "citation_detail": "26,16373–16387",
+      "doi": "10.5194/acp-26-16373-2026",
+      "first_online_date": "2026-11-17",
+      "preprint_date": "2026-05-26",
+      "revision_date": "2026-10-16",
+      "window": "catchup",
+      "lane": [
+        "keyword",
+        "team"
+      ],
+      "branches": [
+        "Q04"
+      ],
+      "framework_cell": "政策与制度（ECA、限速、碳规则、港口监管等） × 能耗与排放",
+      "nearest_prior_work": [
+        "P0122",
+        "P0001"
+      ],
+      "one_line": "SEIMv2.3以日更新船队和脱硫路径修正清单，作者估计可补足最高5.4%的全球船舶CO₂排放。",
+      "comparison": "相对P0122的SEIM全球清单，改进船队覆盖与燃油合规路径；与P0001环境阻力修正属于不同误差来源。",
+      "sample": "2022—2024全球AIS；每天约1.13亿动态、1400万静态信号。",
+      "findings": "作者报告把全部船舶视作低硫燃油用户会低估PM2.5约43%、BC约15%。",
+      "boundary": "模型差异和敏感性证据；独立单船燃油验证受限，不能归因于气旋。",
+      "input_data": "全球AIS及船舶技术、燃油/洗涤器资料；完整原始获取许可未核实。",
+      "output_data": "清单与补充表入口见原文；机器可读数据下载及再利用许可待确认。",
+      "code_status": "专利相关知识产权限制；代码向通讯作者合理申请，未取得。",
+      "reading_scope": "full_html_sections",
+      "additional_reading": "摘要、日期、局限及代码数据声明；完整方法未读。",
+      "source": "https://acp.copernicus.org/articles/26/16373/2026/",
+      "fulltext_url": "https://acp.copernicus.org/articles/26/16373/2026/acp-26-16373-2026.pdf",
+      "access": "开放全文，文章CC BY 4.0；正式版补漏，预印本早于窗口",
+      "id": "W20261207-02",
+      "article_type": "journal_article",
+      "code_obtained": false,
+      "code_run": false,
+      "first_reported_issue": "2026-12-07",
+      "last_reported_issue": "2026-12-07",
+      "correction_status": "所读范围未见勘误；未穷尽核验"
+    },
+    {
+      "id": "W20261207-03",
+      "number": "03",
+      "title": "Port Hierarchy and Transit Times in the Global Container Shipping Network Before and During the Red Sea Crisis",
+      "title_zh": "红海扰动下港口层级与计划航时",
+      "authors": [
+        "Di Wu",
+        "Yida Chen"
+      ],
+      "journal": "Journal of Marine Science and Engineering",
+      "citation_detail": "14(23),2337",
+      "doi": "10.3390/jmse14232337",
+      "first_online_date": "2026-12-04",
+      "window": "new",
+      "lane": [
+        "citation"
+      ],
+      "branches": [
+        "Q03",
+        "Q04"
+      ],
+      "framework_cell": "地缘冲突、制裁与贸易摩擦 × 空间与网络",
+      "nearest_prior_work": [
+        "P0170",
+        "P0134"
+      ],
+      "one_line": "全球前100班轮运营商六个网络快照显示，中间枢纽层收缩；设定绕航情景下运力加权计划航时增加39.95%。",
+      "comparison": "相对P0170航运联盟韧性及P0134周转时间分析，连接节点移除阈值层级与计划航时。",
+      "sample": "2015—2025六个有向加权网络快照；服务与挂靠数据。",
+      "findings": "核心枢纽比例相对稳定；中间枢纽2023年32.14%降至2025年25.85%。",
+      "boundary": "计划航时与情景计算不能等同实测航次延误或气旋影响；层级对阈值敏感。",
+      "input_data": "班轮服务与挂靠记录；实验室保密限制，需向通讯作者申请。",
+      "output_data": "网络与计划航时结果；访问申请受保密限制。",
+      "code_status": "所读部分未核实公开仓库，未取得，许可待核。",
+      "reading_scope": "full_html_sections",
+      "additional_reading": "摘要、引言近邻及局限、数据声明；未完整读方法及图表。",
+      "source": "https://www.mdpi.com/2077-1312/14/23/2337",
+      "fulltext_url": "https://www.mdpi.com/2077-1312/14/23/2337/pdf",
+      "access": "开放全文；数据受限",
+      "code_obtained": false,
+      "code_run": false,
+      "first_reported_issue": "2026-12-07",
+      "last_reported_issue": "2026-12-07"
+    },
+    {
+      "number": "H1",
+      "title": "A modelling system for the exhaust emissions of marine traffic and its application in the Baltic Sea area",
+      "title_zh": "STEAM的AIS—功率—排放方法基础",
+      "authors": [
+        "J.-P. Jalkanen",
+        "A. Brink",
+        "J. Kalli",
+        "H. Pettersson",
+        "J. Kukkonen",
+        "T. Stipa"
+      ],
+      "journal": "Atmospheric Chemistry and Physics",
+      "citation_detail": "9,9209–9223",
+      "doi": "10.5194/acp-9-9209-2009",
+      "first_online_date": "2009-12-07",
+      "preprint_date": "2009-07-17",
+      "window": "backfill",
+      "lane": [
+        "keyword"
+      ],
+      "branches": [
+        "Q04"
+      ],
+      "framework_cell": "气候与环境变化（海冰、长期气候、海况趋势） × 能耗与排放",
+      "nearest_prior_work": [
+        "P0001",
+        "P0010"
+      ],
+      "one_line": "2007年波罗的海AIS清单结合船速、设计速度和发动机参数，RoPax年度燃油预测与船东报告相差约6%以内。",
+      "comparison": "P0001环境修正及P0010不确定性分析的方法前史；文中已涉及波浪，增量判断需回到具体阻力表示。",
+      "sample": "2007年波罗的海船队；摘要列RoPax年度燃油对照。",
+      "findings": "模型预测NOx 400 kt、SOx 138 kt、CO₂ 19 Mt。",
+      "boundary": "年度一致性不能验证小时风暴峰值；船数、事件样本及公式细节未读。",
+      "input_data": "AIS、船舶设计/发动机参数及船东燃油记录；原始许可未核。",
+      "output_data": "区域排放及船型分解；机器可读产品入口未核。",
+      "code_status": "摘要未列代码仓库；未取得、未运行，许可未知。",
+      "reading_scope": "abstract_only",
+      "source": "https://acp.copernicus.org/articles/9/9209/2009/",
+      "fulltext_url": "https://acp.copernicus.org/articles/9/9209/2009/acp-9-9209-2009.pdf",
+      "access": "开放PDF，文章CC BY 3.0",
+      "id": "W20261207-H1",
+      "article_type": "journal_article",
+      "code_obtained": false,
+      "code_run": false,
+      "first_reported_issue": "2026-12-07",
+      "last_reported_issue": "2026-12-07",
+      "correction_status": "所读范围未见勘误；未穷尽核验"
+    },
+    {
+      "number": "H2",
+      "title": "Extension of an assessment model of ship traffic exhaust emissions for particulate matter and carbon monoxide",
+      "title_zh": "STEAM2的颗粒物和CO扩展",
+      "authors": [
+        "J.-P. Jalkanen",
+        "L. Johansson",
+        "J. Kukkonen",
+        "A. Brink",
+        "J. Kalli",
+        "T. Stipa"
+      ],
+      "journal": "Atmospheric Chemistry and Physics",
+      "citation_detail": "12,2641–2659",
+      "doi": "10.5194/acp-12-2641-2012",
+      "first_online_date": "2012-03-12",
+      "preprint_date": "2011-08-05",
+      "window": "backfill",
+      "lane": [
+        "keyword"
+      ],
+      "branches": [
+        "Q04"
+      ],
+      "framework_cell": "气候与环境变化（海冰、长期气候、海况趋势） × 能耗与排放",
+      "nearest_prior_work": [
+        "P0001",
+        "P0122"
+      ],
+      "one_line": "STEAM2扩展PM组分与CO，显式考虑负荷、燃油硫含量、多机配置、减排技术及波浪。",
+      "comparison": "延续H1，提供排放因子与功率需求分离的直接方法先例，可与P0122及本期02对照。",
+      "sample": "发动机功率、燃油与PM组分实验资料；EMEP年度清单比较；丹麦海峡示例。",
+      "findings": "作者报告完成实验资料及年度清单对照；摘要未给总体误差数字。",
+      "boundary": "本轮未核逐船样本数、时间分辨率和误差分布；跨天气迁移待核。",
+      "input_data": "AIS及船舶技术资料、燃油硫含量、实验记录；获取与许可待核。",
+      "output_data": "PM/CO空间清单；公开机器可读下载待核。",
+      "code_status": "公开代码未确认，未取得、未运行。",
+      "reading_scope": "abstract_only",
+      "source": "https://acp.copernicus.org/articles/12/2641/2012/",
+      "fulltext_url": "https://acp.copernicus.org/articles/12/2641/2012/acp-12-2641-2012.pdf",
+      "access": "开放PDF，文章CC BY 3.0",
+      "id": "W20261207-H2",
+      "article_type": "journal_article",
+      "code_obtained": false,
+      "code_run": false,
+      "first_reported_issue": "2026-12-07",
+      "last_reported_issue": "2026-12-07",
+      "correction_status": "所读范围未见勘误；未穷尽核验"
+    },
+    {
+      "id": "W20261207-V1",
+      "number": "V1",
+      "title": "Author Correction: Systemic impacts of disruptions at maritime chokepoints",
+      "authors": [
+        "Jasper Verschuur",
+        "Johannes Lumma",
+        "Jim W. Hall"
+      ],
+      "journal": "Nature Communications",
+      "citation_detail": "17,12123",
+      "doi": "10.1038/s41467-026-80185-5",
+      "related_dois": [
+        "10.1038/s41467-025-65403-w"
+      ],
+      "first_online_date": "2026-11-30",
+      "window": "version_update",
+      "lane": [
+        "team"
+      ],
+      "branches": [
+        "Q04"
+      ],
+      "framework_cell": "无特定驱动：常态活动测量或方法开发 × 经济与贸易",
+      "nearest_prior_work": [
+        "P0131"
+      ],
+      "reading_scope": "full_html_sections",
+      "additional_reading": "出版社索引文本中的更正内容；网页直接打开失败。",
+      "one_line": "P0131经济损失数字更正，年损失风险由107亿改为98亿美元，集装箱运价增量由76亿改为34亿美元。",
+      "source": "https://www.nature.com/articles/s41467-026-80185-5",
+      "access": "出版社更正文本可经索引读取，PDF未取得",
+      "code_obtained": false,
+      "code_run": false,
+      "first_reported_issue": "2026-12-07",
+      "last_reported_issue": "2026-12-07"
+    }
+  ],
+  "remaining": [
+    "走锚论文日期未闭合",
+    "JIT海况航速航线优化 DOI 10.1016/j.tre.2026.105430 缺摘要与出版者日期确认",
+    "融合排放预测 DOI 10.1016/j.trd.2026.105638 DOI于9月创建，12月卷期不足以认定新发表",
+    "引文、期刊分页、团队成员覆盖仍有缺口"
+  ]
+}

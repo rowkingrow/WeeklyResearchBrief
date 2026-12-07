@@ -1,0 +1,83 @@
+{
+  "issue": "2026-12-07",
+  "status": "content_checked_with_search_limits",
+  "base_sha": "5f71d9d83decf2e312e06d4de392f7c1ed2dacb4",
+  "researchmap_sha": "1f5025ffbe0d5366e61a6520c1be0a50278f5d09",
+  "required_reads": {
+    "weekly": 5,
+    "researchmap": 8,
+    "success": 13
+  },
+  "visibility": "public",
+  "branch_rules": {
+    "protected": false,
+    "rulesets": []
+  },
+  "dedup": {
+    "lookup_records": 398,
+    "weekly_before": 68,
+    "weekly_after": 74,
+    "new_records": 6,
+    "existing_objects_unchanged": true,
+    "scan": {
+      "unique_records": 1016,
+      "duplicates": {
+        "P": 6,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "weekly": 6
+      },
+      "lanes": {
+        "citation": {
+          "attempted": 110,
+          "resolved": 96,
+          "records": 126
+        },
+        "venue": {
+          "attempted": 12,
+          "resolved": 8,
+          "records": 921
+        },
+        "team": {
+          "attempted": 44,
+          "resolved": 37,
+          "records": 65
+        }
+      },
+      "selected_lanes": {
+        "16373": [
+          "team"
+        ],
+        "80185": [
+          "team"
+        ],
+        "logistics10120291": [
+          "citation"
+        ],
+        "jmse14232337": [
+          "citation"
+        ]
+      }
+    }
+  },
+  "reading": {
+    "focus": "01 full_html_sections",
+    "pdf_pages_checked": 0,
+    "code_obtained": 0,
+    "code_run": 0,
+    "numerical_replication": false
+  },
+  "permissions": {
+    "researchmap_writes": 0,
+    "drive_writes": 0,
+    "automation_changes": 0
+  },
+  "limitations": [
+    "走锚论文日期未闭合",
+    "JIT海况航速航线优化 DOI 10.1016/j.tre.2026.105430 缺摘要与出版者日期确认",
+    "融合排放预测 DOI 10.1016/j.trd.2026.105638 DOI于9月创建，12月卷期不足以认定新发表",
+    "引文、期刊分页、团队成员覆盖仍有缺口"
+  ],
+  "byte_check": "Publication receipt records fixed-commit UTF-8 content equality after remote readback."
+}
