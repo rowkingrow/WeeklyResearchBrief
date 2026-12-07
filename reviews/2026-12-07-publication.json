@@ -1,0 +1,44 @@
+{
+  "issue": "2026-12-07",
+  "status": "published_readback_verified_with_coverage_limits",
+  "content_commit": "8b6452dadd4633fd284e1e87a8c65215c86742aa",
+  "completed_at_utc": "2026-12-07 00:09:31 UTC",
+  "files": [
+    {
+      "path": "README.md",
+      "equal": true,
+      "sha": "70f145a7e037f5537fe1b06c4ba9301d76fe095d"
+    },
+    {
+      "path": "index/papers.json",
+      "equal": true,
+      "sha": "8b6d97bbddfb4eb2c7a90cc835745598c3fc0977"
+    },
+    {
+      "path": "briefs/2026/2026-12-07.md",
+      "equal": true,
+      "sha": "851a3f5085f2300b8e7aa304f72239fd58b02aea"
+    },
+    {
+      "path": "briefs/2026/2026-12-07.papers.json",
+      "equal": true,
+      "sha": "9005cfed6ef34c3addba889505336bc412ae954c"
+    },
+    {
+      "path": "reviews/2026-12-07-checks.json",
+      "equal": true,
+      "sha": "707f92e8055766c958667408e324143913afd8f7"
+    }
+  ],
+  "readback": "Exact UTF-8 string equality for all five files; remote blob IDs recorded.",
+  "preserved_index_objects": 68,
+  "new_index_objects": 6,
+  "scientific_code_run": 0,
+  "numerical_replication": false,
+  "pdf_visual_checks": 0,
+  "search_complete": false,
+  "remaining": "14 unresolved anchors; 4 unresolved source identities and capped journal pages; 7 unresolved team contacts, additional members not exhaustive; Chinese databases and complete timeless backfill citation traversal pending.",
+  "researchmap_writes": 0,
+  "drive_writes": 0,
+  "automation_changes": 0
+}
